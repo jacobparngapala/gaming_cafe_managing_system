@@ -2,8 +2,11 @@
 
 ## PROPONENTS:
 Estilo, Jaska V. - Team Leader, Backend Developer
+
 Ancheta, Thirdy L.
-Discaya, Nigel Marcus B.
+
+Discaya, Nigel Marcus B. - Graphic Designer
+
 Maningat, Andrei P.
 
 ## DESCRIPTION:
